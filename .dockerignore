@@ -1,0 +1,7 @@
+.claude
+markitdown/.git
+markitdown/.github
+markitdown/.devcontainer
+**/__pycache__
+**/*.pyc
+**/*.pyo
